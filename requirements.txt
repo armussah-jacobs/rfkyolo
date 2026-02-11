@@ -1,0 +1,8 @@
+ultralytics==8.3.19
+supervision[assets]==0.24.0
+torch
+torchvision
+opencv-python-headless
+tqdm
+azure-storage-blob
+azure-identity
